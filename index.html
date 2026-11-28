@@ -6,63 +6,95 @@
 <title>La Pizza Club · Family pizzeria since 1976 in North Buffalo, Buffalo NY (sample)</title>
 <meta name="description" content="Private sample website for La Pizza Club, 1511 Hertel Ave, Buffalo NY. Not live and not official.">
 <meta name="robots" content="noindex,nofollow"><!-- private pitch mock: not for search engines -->
-<meta name="theme-color" content="#c4271c">
+<meta name="theme-color" content="#d9541e">
+<link rel="preload" href="assets/fonts/Bungee-Regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/la-pizza-club.webp" as="image" type="image/webp">
+<script>document.documentElement.className+=' js'</script>
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Restaurant", "name": "La Pizza Club", "address": {"@type": "PostalAddress", "streetAddress": "1511 Hertel Ave", "addressLocality": "Buffalo", "addressRegion": "NY", "postalCode": "14216"}, "telephone": "+17168373838"}</script>
 </head>
-<body>
-<div class="pitchbar"><b>Private preview</b> A sample site made for La Pizza Club. Not live, not official. Photos are generated art until you approve your own.</div>
-<header class="site"><div class="wrap">
-  <a class="logo" href="#top" aria-label="La Pizza Club home">La Pizza Club</a>
-  <nav class="top" aria-label="Main"><a href="#menu">The menu</a><a href="#how">Ways to order</a><a href="#visit">Hours &amp; visit</a></nav>
-  <a class="btn primary sm" href="tel:+17168373838">📞 Call</a>
-</div></header>
+<body class="s-la-pizza-club">
+<div class="pitchbar"><b>Private preview</b> A sample site made for La Pizza Club. Not live, not official. Art is generated until you approve your own photos.</div>
+<div class="topbar">
+ <header class="site"><div class="wrap"><a class="logo" href="#top" aria-label="La Pizza Club home">La Pizza Club<span class="chip716">716</span></a><nav class="top" aria-label="Main"><a href="#menu">The menu</a><a href="#how">Ways to order</a><a href="#visit">Hours &amp; visit</a></nav></div></header>
+ <nav class="actions" aria-label="Quick actions">
+  <a href="tel:+17168373838"><span class="ic">📞</span>Call<small>(716) 837-3838</small></a>
+  <a href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener"><span class="ic">📍</span>Directions<small>1511 Hertel Ave</small></a>
+  <a href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener"><span class="ic">📷</span>Instagram<small>@la_pizza_club</small></a>
+ </nav>
+</div>
 <main id="top">
-<section class="hero center"><div class="wrap">
-  <div>
-    <span class="badge" id="openBadge"><i></i><span id="openText">Family pizzeria since 1976</span></span>
-    <p class="eyebrow">Family owned & operated since 1976</p>
-    <h1>Hertel Ave's <em>pizza club</em></h1>
-    <p class="lead">Pizza, wings, subs, wraps and dinners from a family kitchen that's been at it since 1976. Eat in, take out or get it delivered.</p>
-    <div class="rating"><span class="stars" aria-hidden="true">★★★★★</span>4.4 on Google · 207 reviews</div>
-    <div class="cta"><a class="btn primary" href="tel:+17168373838">📞 837-3838</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener">📍 Directions</a><a class="btn alt" href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">Instagram @la_pizza_club</a></div>
+<section class="hero"><div class="herogrid wrap">
+  <div class="copy">
+    <span class="badge in-up" id="openBadge" style="--d:0"><i></i><span id="openText">Family pizzeria since 1976</span></span>
+    <p class="eyebrow in-up" style="--d:1">Family owned & operated since 1976 · Hertel Ave · 716</p>
+    <h1 aria-label="Hertel Ave&#x27;s pizza club"><span class="w" style="--w:0">Hertel</span> <span class="w" style="--w:1">Ave's</span> <em><span class="w" style="--w:2">pizza</span> <span class="w" style="--w:3">club</span></em></h1>
+    <p class="lead in-up" style="--d:3">Pizza, wings, subs, wraps and dinners from a family kitchen that has been at it since 1976. Eat in, take out or get it delivered.</p>
+    <div class="rating in-up" style="--d:4"><span class="stars" aria-hidden="true">★★★★★</span>4.4 on Google · 207 reviews</div>
+    <div class="cta in-up" style="--d:5"><a class="btn" href="tel:+17168373838">📞 (716) 837-3838</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener">📍 Directions</a><a class="btn ghost" href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">Instagram @la_pizza_club</a></div>
+    <div class="hood in-up" style="--d:6"><span>Hertel Ave</span><span>North Buffalo</span><span>716</span></div>
   </div>
-  <div class="art" aria-hidden="true"><img src="assets/la-pizza-club.png" alt="" width="440" height="440"></div>
+  <div class="art" data-parallax="-0.08" style="transform:translateY(var(--py,0px))"><img src="assets/la-pizza-club.webp" alt="" width="720" height="626" fetchpriority="high"></div>
+</div>
+<div class="burst" aria-hidden="true"></div>
+<svg class="est" viewBox="0 0 160 160" aria-hidden="true"><defs><path id="estp" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><circle cx="80" cy="80" r="76" fill="#d9541e"/><circle cx="80" cy="80" r="66" fill="none" stroke="#f6e7c8" stroke-width="2" stroke-dasharray="3 5"/><g class="estr"><text font-size="14.5" fill="#f6e7c8" letter-spacing="3.2" font-family="Bungee"><textPath href="#estp">FAMILY OWNED · FAMILY OPERATED ·</textPath></text></g><text x="80" y="76" text-anchor="middle" font-family="Bungee" font-size="14" fill="#f6e7c8">EST.</text><text x="80" y="104" text-anchor="middle" font-family="Bungee" font-size="30" fill="#ffd45a">1976</text></svg>
+<div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>
+<div class="skywrap"><svg class="sky" viewBox="0 0 800 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="ln" pathLength="1" d="M0,130 H800"/><path class="ln" pathLength="1" d="M30,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M54,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M78,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M102,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M126,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M150,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M174,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M198,130 V66.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M32,56 V36 H216 V56"/><path class="ln" pathLength="1" d="M112.0,36 V26 H136.0 V36"/><path class="ln" pathLength="1" d="M216,44 L278,78 V130"/><path class="ln" pathLength="1" d="M30,50 H218"/><path class="ln" pathLength="1" d="M330,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M354,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M378,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M402,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M426,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M450,130 V84.0 a10.0,10.0 0 0 1 20,0 V130"/><path class="ln" pathLength="1" d="M332,74 V54 H468 V74"/><path class="ln" pathLength="1" d="M388.0,54 V44 H412.0 V54"/><path class="ln" pathLength="1" d="M468,62 L530,96 V130"/><path class="ln" pathLength="1" d="M330,68 H470"/><path class="ln" pathLength="1" d="M560,130 V70 H604 V130"/><path class="ln" pathLength="1" d="M566,80 h6 M592,80 h6"/><path class="ln" pathLength="1" d="M566,96 h6 M592,96 h6"/><path class="ln" pathLength="1" d="M566,112 h6 M592,112 h6"/><path class="ln" pathLength="1" d="M620,130 V86 L645.0,72 L670,86 V130"/><path class="ln" pathLength="1" d="M626,96 h6 M658,96 h6"/><path class="ln" pathLength="1" d="M626,112 h6 M658,112 h6"/><path class="ln" pathLength="1" d="M0,130 H800"/></svg></div>
+</section>
+<div class="ticker" aria-hidden="true"><div class="tr"><span>Pizza</span><span class="dot">✦</span><span>Wings from the Pit</span><span class="dot">✦</span><span>Subs</span><span class="dot">✦</span><span>Wraps</span><span class="dot">✦</span><span>Dinners</span><span class="dot">✦</span><span>Gift certificates</span><span class="dot">✦</span><span>Since 1976</span><span class="dot">✦</span><span>716</span><span class="dot">✦</span><span>Pizza</span><span class="dot">✦</span><span>Wings from the Pit</span><span class="dot">✦</span><span>Subs</span><span class="dot">✦</span><span>Wraps</span><span class="dot">✦</span><span>Dinners</span><span class="dot">✦</span><span>Gift certificates</span><span class="dot">✦</span><span>Since 1976</span><span class="dot">✦</span><span>716</span><span class="dot">✦</span></div></div>
+
+<section class="block" id="menu"><div class="wrap"><p class="eyebrow" data-reveal>The menu</p><h2 data-reveal style="--i:1">Pizza, wings & more</h2><p class="sub" data-reveal style="--i:2">From their menu. Prices and specials: confirm with owner.</p><div class="cards"><div class="card" data-reveal style="--i:0"><h3>Pizza</h3><p>Classic cheese and pepperoni plus specialty pies.</p></div><div class="card" data-reveal style="--i:1"><h3>Wings</h3><p>Chicken wings, including their 'Wings from the Pit', and boneless wings.</p></div><div class="card" data-reveal style="--i:2"><h3>Subs & wraps</h3><p>Hot and cold subs and wraps.</p></div><div class="card" data-reveal style="--i:3"><h3>Dinners</h3><p>Hearty dinners for the family.</p></div><div class="card" data-reveal style="--i:4"><h3>Deals<span class="confirm">confirm with owner</span></h3><p>Lunch, nightly and everyday specials, plus pizza-and-wings combos.</p></div><div class="card" data-reveal style="--i:5"><h3>Gift certificates</h3><p>Available.</p></div></div></div></section><section class="block alt-bg" id="how"><div class="wrap"><p class="eyebrow" data-reveal>Ways to order</p><h2 data-reveal style="--i:1">Your way</h2><div class="steps"><div class="step" data-reveal style="--i:0"><div class="n">1</div><h3>Eat in</h3><p>Stop by Hertel Ave.</p></div><div class="step" data-reveal style="--i:1"><div class="n">2</div><h3>Take out</h3><p>Call it in: (716) 837-3838.</p></div><div class="step" data-reveal style="--i:2"><div class="n">3</div><h3>Delivery</h3><p>Offered, per their website. Delivery area: confirm with owner.</p></div></div></div></section>
+<section class="block" id="about"><div class="wrap story"><p class="eyebrow" data-reveal>About · North Buffalo</p><h2 data-reveal style="--i:1">Loyal customers since 1976<span class="confirm">confirm with owner</span></h2><p data-reveal style="--i:2">'We're always open to suggestions,' says the restaurant's own website. They accept Mastercard, Visa, American Express and Discover.</p><p class="note" data-reveal>From lapizzaclub.com. Confirm wording with owner.</p></div></section>
+<section class="block alt-bg" id="visit"><div class="wrap visit">
+  <div data-reveal><p class="eyebrow">Hours</p><h2>When to come by<span class="confirm">confirm with owner</span></h2>
+   <table class="hours" id="hoursBody"><tr data-d="1"><td>Monday</td><td>Closed</td></tr><tr data-d="2"><td>Tuesday</td><td>10am – 9pm</td></tr><tr data-d="3"><td>Wednesday</td><td>10am – 9pm</td></tr><tr data-d="4"><td>Thursday</td><td>10am – 9pm</td></tr><tr data-d="5"><td>Friday</td><td>10am – 9pm</td></tr><tr data-d="6"><td>Saturday</td><td>1 – 9pm</td></tr><tr data-d="0"><td>Sunday</td><td>12 – 8pm</td></tr></table><p class="note"></p></div>
+  <div data-reveal style="--i:2"><p class="eyebrow">Find us in North Buffalo</p><h2>Visit</h2>
+   <div class="contact"><p><b>La Pizza Club</b><br>1511 Hertel Ave<br>Buffalo, NY 14216<br>North Buffalo, Hertel Ave · 716</p><p><a href="tel:+17168373838">(716) 837-3838</a></p>
+    <div class="btns"><a class="btn" href="tel:+17168373838">📞 Call</a><a class="btn ghost" href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener">📍 Directions</a><a class="btn ghost" href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">@la_pizza_club</a></div></div>
+   <div class="mapbox"><iframe title="Map to La Pizza Club" src="https://www.google.com/maps?q=1511+Hertel+Ave+Buffalo+NY+14216&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
 </div></section>
-<section class="block" id="menu"><div class="wrap"><p class="eyebrow">The menu</p><h2>Pizza, wings & more</h2><p class="sub">From their menu. Prices and specials: confirm with owner.</p><div class="cards"><div class="card"><h3>Pizza</h3><p>Classic cheese and pepperoni plus specialty pies.</p></div><div class="card"><h3>Wings</h3><p>Chicken wings, including their 'Wings from the Pit', and boneless wings.</p></div><div class="card"><h3>Subs & wraps</h3><p>Hot and cold subs and wraps.</p></div><div class="card"><h3>Dinners</h3><p>Hearty dinners for the family.</p></div><div class="card"><h3>Deals<span class="confirm">confirm with owner</span></h3><p>Lunch, nightly and everyday specials, plus pizza-and-wings combos.</p></div><div class="card"><h3>Gift certificates</h3><p>Available.</p></div></div></div></section><section class="block" id="how"><div class="wrap"><p class="eyebrow">Ways to order</p><h2>Your way</h2><div class="steps"><div class="step"><div class="n">1</div><h3>Eat in</h3><p>Stop by Hertel Ave.</p></div><div class="step"><div class="n">2</div><h3>Take out</h3><p>Call it in: (716) 837-3838.</p></div><div class="step"><div class="n">3</div><h3>Delivery</h3><p>Offered, per their website. Delivery area: confirm with owner.</p></div></div></div></section>
-<section class="block" id="about"><div class="wrap story"><p class="eyebrow">About</p><h2>Loyal customers since 1976<span class="confirm">confirm with owner</span></h2><p>'We're always open to suggestions,' says the restaurant's own website. They accept Mastercard, Visa, American Express and Discover.</p><p class="note">From lapizzaclub.com. Confirm wording with owner.</p></div></section>
-<section class="block" id="visit"><div class="wrap visit">
-  <div><p class="eyebrow">Hours</p><h2>When to come by<span class="confirm">confirm with owner</span></h2>
-    <table class="hours" id="hoursBody"><tr data-d="1"><td>Monday</td><td>Closed</td></tr><tr data-d="2"><td>Tuesday</td><td>10am – 9pm</td></tr><tr data-d="3"><td>Wednesday</td><td>10am – 9pm</td></tr><tr data-d="4"><td>Thursday</td><td>10am – 9pm</td></tr><tr data-d="5"><td>Friday</td><td>10am – 9pm</td></tr><tr data-d="6"><td>Saturday</td><td>1 – 9pm</td></tr><tr data-d="0"><td>Sunday</td><td>12 – 8pm</td></tr></table>
-    <p class="note"></p></div>
-  <div><p class="eyebrow">Find us</p><h2>Visit</h2>
-    <div class="contact"><p><b>La Pizza Club</b><br>1511 Hertel Ave<br>Buffalo, NY 14216<br>North Buffalo, Hertel Ave</p>
-      <p><a href="tel:+17168373838">(716) 837-3838</a></p>
-      <div class="btns"><a class="btn primary" href="tel:+17168373838">📞 Call</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener">📍 Directions</a><a class="btn alt" href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">@la_pizza_club</a></div></div></div>
-</div></section>
-<section class="block" id="notes"><div class="wrap"><p class="eyebrow">For the owner</p><h2>To confirm before going live</h2>
-  <ul class="note" style="font-size:15.5px;line-height:1.7"><li>Current menu with prices (the PDF on their site)</li><li>Hours (Google listing; Saturday starts at 1pm)</li><li>Delivery area and any ordering platform to link</li><li>Owner story and family names</li><li>Real photos</li></ul>
-  <p class="note">Facts on this sample come from public sources: lapizzaclub.com (since 1976, services, payment); Google listing (hours, 4.4 / 207 reviews); Instagram @la_pizza_club (seen in a search result).</p></div></section>
+<section class="block" id="notes"><div class="wrap"><p class="eyebrow" data-reveal>For the owner</p><h2 data-reveal style="--i:1">To confirm before going live</h2>
+ <ul class="note" style="font-size:15.5px;line-height:1.7" data-reveal><li>Current menu with prices (the PDF on their site)</li><li>Hours (Google listing; Saturday starts at 1pm)</li><li>Delivery area and any ordering platform to link</li><li>Owner story and family names</li><li>Real photos</li></ul>
+ <p class="note">Facts on this sample come from public sources: lapizzaclub.com (since 1976, services, payment); Google listing (hours, 4.4 / 207 reviews); Instagram @la_pizza_club (seen in a search result).</p></div></section>
 </main>
-<footer class="site"><div class="wrap">
-  <div><div class="logo">La Pizza Club</div><p>Family pizzeria on Hertel Ave since 1976.</p></div>
-  <div><b>Visit</b><br>1511 Hertel Ave<br>Buffalo, NY 14216<br><a href="tel:+17168373838">(716) 837-3838</a></div>
-  <div><b>Follow</b><br><a href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">@la_pizza_club</a></div>
-  <p class="credit"><b>Sample by Manu</b> · Prepared for La Pizza Club · Not live. Not affiliated until approved by the owner. Facts marked "confirm with owner" are unverified.</p>
-</div></footer>
-<div class="callbar"><a class="btn primary" href="tel:+17168373838">📞 Call</a><a class="btn alt" href="https://www.google.com/maps/dir/?api=1&destination=La+Pizza+Club+1511+Hertel+Ave+Buffalo+NY+14216" target="_blank" rel="noopener">📍 Directions</a></div>
-<script>
-// "Open now" badge + today's row, computed in Buffalo time (America/New_York). Hours still need owner confirmation.
+<footer class="site"><div class="wrap"><div class="fgrid">
+ <div><div class="logo">La Pizza Club<span class="chip716">716</span></div><p>Family pizzeria on Hertel Ave since 1976.<br>Proudly Buffalo. Made in Buffalo, NY.</p></div>
+ <div><b>Visit</b><br>1511 Hertel Ave<br>Buffalo, NY 14216<br><a href="tel:+17168373838">(716) 837-3838</a></div>
+ <div><b>Follow</b><br><a href="https://www.instagram.com/la_pizza_club/" target="_blank" rel="noopener">@la_pizza_club</a></div>
+ <svg class="stamp" viewBox="0 0 140 140" role="img" aria-label="Made in Buffalo, New York, 716"><defs><path id="ring" d="M70,70 m-52,0 a52,52 0 1,1 104,0 a52,52 0 1,1 -104,0"/></defs>
+<circle cx="70" cy="70" r="64" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="70" cy="70" r="40" fill="none" stroke="currentColor" stroke-width="1" stroke-dasharray="2 4"/>
+<g class="stamp-ring"><text font-size="12.5" letter-spacing="3.1" fill="currentColor" font-weight="700"><textPath href="#ring" startOffset="0">MADE IN BUFFALO · NEW YORK · 716 · </textPath></text></g>
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M52,88 V66 a6,6 0 0 1 12,0 V88 M64,88 V62 a6,6 0 0 1 12,0 V88 M76,88 V66 a6,6 0 0 1 12,0 V88 M48,88 H92"/></g></svg>
+</div><p class="credit"><b>Sample by Manu</b> · Prepared for La Pizza Club · Not live. Not affiliated until approved by the owner. Facts marked "confirm with owner" are unverified.</p></div>
+<div class="skywrap"><svg class="sky foot" viewBox="0 0 800 140" preserveAspectRatio="xMidYMax slice" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path class="ln" pathLength="1" d="M0,130 H800"/><path class="ln" pathLength="1" d="M20,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M42,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M64,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M86,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M108,130 V79.0 a9.0,9.0 0 0 1 18,0 V130"/><path class="ln" pathLength="1" d="M22,70 V50 H124 V70"/><path class="ln" pathLength="1" d="M61.0,50 V40 H85.0 V50"/><path class="ln" pathLength="1" d="M124,58 L186,92 V130"/><path class="ln" pathLength="1" d="M20,64 H126"/><path class="ln" pathLength="1" d="M330,130 V90 H430 V130"/><path class="ln" pathLength="1" d="M342,90 V66 H418 V90"/><path class="ln" pathLength="1" d="M358,66 V40 H402 V66"/><path class="ln" pathLength="1" d="M370,40 V20 H390 V40"/><path class="ln" pathLength="1" d="M380,20 V4"/><path class="ln" pathLength="1" d="M350,130 V104 M370,130 V104 M390,130 V104 M410,130 V104"/><path class="ln" pathLength="1" d="M368,66 V48 M392,66 V48 M380,66 V48"/><path class="ln" pathLength="1" d="M250,130 V66 L273.0,52 L296,66 V130"/><path class="ln" pathLength="1" d="M256,76 h6 M284,76 h6"/><path class="ln" pathLength="1" d="M256,92 h6 M284,92 h6"/><path class="ln" pathLength="1" d="M256,108 h6 M284,108 h6"/><path class="ln" pathLength="1" d="M470,130 V52 H510 V130"/><path class="ln" pathLength="1" d="M476,62 h6 M498,62 h6"/><path class="ln" pathLength="1" d="M476,78 h6 M498,78 h6"/><path class="ln" pathLength="1" d="M476,94 h6 M498,94 h6"/><path class="ln" pathLength="1" d="M476,110 h6 M498,110 h6"/><path class="ln" pathLength="1" d="M512,130 V74 H546 V130"/><path class="ln" pathLength="1" d="M518,84 h6 M534,84 h6"/><path class="ln" pathLength="1" d="M518,100 h6 M534,100 h6"/><path class="ln" pathLength="1" d="M518,116 h6 M534,116 h6"/><path class="ln" pathLength="1" d="M560,130 V38 H610 V130"/><path class="ln" pathLength="1" d="M579.0,38 V12 L585.0,-10 L591.0,12 V38"/><path class="ln" pathLength="1" d="M566,48 h6 M598,48 h6"/><path class="ln" pathLength="1" d="M566,64 h6 M598,64 h6"/><path class="ln" pathLength="1" d="M566,80 h6 M598,80 h6"/><path class="ln" pathLength="1" d="M566,96 h6 M598,96 h6"/><path class="ln" pathLength="1" d="M566,112 h6 M598,112 h6"/><path class="ln" pathLength="1" d="M640,130 V80 H680 V130"/><path class="ln" pathLength="1" d="M646,90 h6 M668,90 h6"/><path class="ln" pathLength="1" d="M646,106 h6 M668,106 h6"/></svg></div></footer>
+<script>var HOURS=[[12, 20], null, [10, 21], [10, 21], [10, 21], [10, 21], [13, 21]];
 (function(){
-  var hours=[[12, 20], null, [10, 21], [10, 21], [10, 21], [10, 21], [13, 21]];
+ var de=document.documentElement,rm=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+ // open badge + today's row (Buffalo time)
+ try{
   var parts=new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date());
-  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[parts.find(function(p){return p.type==='weekday'}).value];
-  var h=parseInt(parts.find(function(p){return p.type==='hour'}).value,10)%24+parseInt(parts.find(function(p){return p.type==='minute'}).value,10)/60;
-  var row=document.querySelector('#hoursBody tr[data-d="'+wd+'"]'); if(row) row.classList.add('today');
-  var b=document.getElementById('openBadge'), t=document.getElementById('openText'), r=hours[wd];
-  if(r && h>=r[0] && h<r[1]){b.className='badge open';t.textContent='Open now';}
-  else if(r && h<r[0]){b.className='badge closed';t.textContent='Closed now · opens later today';}
-  else {b.className='badge closed';t.textContent='Closed now';}
+  var g=function(t){return parts.find(function(p){return p.type===t}).value};
+  var wd={Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6}[g('weekday')],h=parseInt(g('hour'),10)%24+parseInt(g('minute'),10)/60;
+  var row=document.querySelector('#hoursBody tr[data-d="'+wd+'"]');if(row)row.classList.add('today');
+  var b=document.getElementById('openBadge'),t=document.getElementById('openText'),r=HOURS[wd];
+  if(r&&h>=r[0]&&h<r[1]){b.className='badge open';t.textContent='Open now';}
+  else if(r&&h<r[0]){b.className='badge closed';t.textContent='Closed now · opens later today';}
+  else{b.className='badge closed';t.textContent='Closed now';}
+ }catch(e){}
+ if(rm)return;
+ // scroll reveal
+ var els=[].slice.call(document.querySelectorAll('[data-reveal]'));
+ if('IntersectionObserver' in window){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(function(el){io.observe(el)});
+ }else{els.forEach(function(el){el.classList.add('in')})}
+ // gentle parallax
+ var px=[].slice.call(document.querySelectorAll('[data-parallax]')),tick=false;
+ function upd(){tick=false;var y=window.scrollY;px.forEach(function(el){var s=parseFloat(el.getAttribute('data-parallax'));if(y<1400)el.style.setProperty('--py',(y*s).toFixed(1)+'px')})}
+ if(px.length)window.addEventListener('scroll',function(){if(!tick){tick=true;requestAnimationFrame(upd)}},{passive:true});
+ // pointer glow / tilt (desktop only)
+ var hero=document.querySelector('.hero');
+ if(hero&&matchMedia('(pointer:fine)').matches){hero.addEventListener('pointermove',function(e){var r=hero.getBoundingClientRect();hero.style.setProperty('--mx',((e.clientX-r.left)/r.width).toFixed(3));hero.style.setProperty('--my',((e.clientY-r.top)/r.height).toFixed(3))},{passive:true})}
 })();
 </script>
 </body>
